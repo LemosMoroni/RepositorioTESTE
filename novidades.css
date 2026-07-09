@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Barlow", sans-serif;
+  background-color: #f2f2f7;
+  color: #1c1c1e;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background-color: #ffffff;
+  padding: 16px;
+  border-bottom: 3px solid #003087;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 16px rgba(0, 48, 135, 0.12);
+}
+header h1 {
+  color: #003087;
+  font-family: "barlow", sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  margin-left: 40px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  line-height: 1.3;
+  text-align: center;
+  
+}
+main {
+  background-color: #e8eef8;
+  max-width: 1000px;
+  max-height: 1000px;
+  height: 100%;
+  text-align: center;
+  margin: 30px auto;
+  padding: 300px;
+  display: flex;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+  border-radius: 20px;
+  border-top: 4px solid #f47920;
+}
+h2 {
+  font-family: "barlow", sans-serif;
+  color: #003087;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 28px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+  margin-bottom: 30px;
+}
+button {
+  font-family: "barlow", sans-serif;
+  width: 100%;
+  height: 54px;
+  background-color: #004bb5;
+  color: #ffffff;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 6px 24px rgba(0, 48, 135, 0.28);
+}
+a {
+  text-decoration: none;
+}
+button:hover {
+  background-color: #003087;
+  color: #e8eef8;
+}
+footer {
+  text-align: center;
+  padding: 20px 16px;
+  font-size: 12px; color: #AEAEB2;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+}
+.footer-logo {
+  width: 18px; height: 18px;
+  object-fit: contain;
+  opacity: 0.45;
+}
